@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Campus Pool | Offline simulation</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:74px}body{margin:0;background:#fffaf2;color:#302023;font:15px/1.45 "Segoe UI",Arial,sans-serif;--red:#be3420;--line:#e6dbce;--green:#24634a}button,select{font:inherit;color:inherit;cursor:pointer;font-weight:650;border:1px solid var(--line);background:#fffefa;border-radius:30px;min-height:42px;padding:9px 16px}button:hover:enabled,select:hover{border-color:var(--red);box-shadow:0 3px 0 #542d1915;transform:translateY(-1px)}button:disabled{cursor:default;opacity:.55}:focus-visible{outline:3px solid #4161d7;outline-offset:3px}svg{vertical-align:middle}button svg{margin-right:6px}.notice{text-align:center;background:#302023;color:#fff9ef;font-size:13px;padding:8px 12px;position:sticky;top:0;z-index:5}.notice b{letter-spacing:1px;color:#ffca82;margin-right:10px}.wrap{width:min(1140px,92%);margin:auto}nav,.row,.spread,.brand,.qty,.actions{display:flex;align-items:center;gap:12px}nav,.spread{justify-content:space-between}nav{padding:19px 0}.brand{font-size:25px;letter-spacing:-1.2px;font-weight:900;gap:8px}.brand span{color:var(--red)}nav button,.actions button{font-size:14px}.plain{background:none;border-color:transparent}.hero{background:#ffdfb0;border-radius:26px;overflow:hidden;position:relative;padding:30px 4%}.drawing{position:absolute;right:0;bottom:0;width:47%;height:100%}.copy{position:relative;width:58%}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.045em}h1{font-size:clamp(29px,3.85vw,48px);font-weight:900;margin:6px 0 10px}h1 em{font-family:Georgia,serif;color:#ad301e}h2{font-size:27px}h3{font-size:20px}.eyebrow{font-size:12px;letter-spacing:1.6px;font-weight:800;color:#873221;text-transform:uppercase}.hero p{font-size:16px;max-width:460px}.location{margin-top:20px;display:inline-flex;align-items:center;gap:8px;background:#fffaf2;border-radius:14px;padding-left:14px;max-width:100%}.location select{border:0;background:transparent;min-width:0;padding:12px 4px;margin-right:12px}.location span{font-size:13px;color:#685753}.section{margin:30px 0 16px}.sub,small{color:#715f59;font-size:14px}.pools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pool,.panel,.dish{background:#fffefa;border:1px solid var(--line);border-radius:20px;padding:20px}.pool{text-align:left;font-weight:400;position:relative;transition:.15s}.pool[aria-pressed=true]{background:#fff2e6;border-color:#ce4126;box-shadow:inset 0 0 0 1px #ce4126}.logo,.round{display:grid;place-items:center;flex:none;border-radius:50%;width:50px;height:50px}.round{width:21px;height:21px;border:1px solid #cfbfb5;margin-left:auto}.pool[aria-pressed=true] .round{background:var(--red);color:white;border:0}.pool svg{margin:0}.title{display:block;font-size:19px;letter-spacing:-.6px}.meter{display:flex;gap:5px;margin:15px 0 9px}.meter i{background:#eae2d7;height:6px;border-radius:8px;flex:1}.meter .on{background:#318064}.pool .spread{font-size:14px}.green{color:var(--green)}.grid{display:grid;grid-template-columns:1.85fr 1fr;gap:24px;margin:30px 0;align-items:start}.menu{display:grid;gap:12px;margin-top:16px}.dish{display:flex;gap:16px;align-items:center;padding:12px 16px 12px 12px}.dish>svg{width:108px;flex:none;border-radius:14px}.info{flex:1}.info p{margin:4px 0 6px}.tag{font-size:12px;font-weight:700;color:var(--green);display:inline-flex;align-items:center;gap:5px}.tag:before{content:'';width:11px;height:11px;background:radial-gradient(circle,#24804b 40%,transparent 45%);border:1px solid}.dish h3{font-size:18px;margin-top:3px;letter-spacing:-.4px}.add,.qty{background:#fff6ef;color:var(--red);border:1px solid #dc9b86;font-weight:750;border-radius:13px}.add{width:98px}.qty{gap:0;justify-content:space-between}.qty button{border:none;background:none;padding:0;width:38px;font-size:20px}.qty b{min-width:20px;text-align:center}.panel{padding:23px}.bag{position:sticky;top:66px}.empty{padding:22px 0;text-align:center}.empty h3{margin:10px 0 6px}.bill{border-top:1px dashed #d7c6b7;padding-top:12px;margin-top:16px}.bill .spread,.items .spread{margin:9px 0}.items{margin-top:16px}.items b,.bill b{white-space:nowrap}.total{font-size:20px;font-weight:800}.note{background:#edf5e9;border-radius:13px;color:#295440;font-size:14px;padding:14px;margin:15px 0}.primary{background:#bd341f;color:white;border:0;width:100%;border-radius:13px;padding:14px;font-size:16px}.primary:disabled{background:#ebe4dc;color:#72645f;opacity:1}.actions{flex-wrap:wrap;justify-content:center;margin:28px auto}.actions button{padding:8px 13px}.center{text-align:center}.tiny{font-size:12px;margin-top:8px}footer{margin:30px auto;padding:20px 0;border-top:1px solid var(--line)}dialog{border:none;padding:26px;border-radius:22px;color:inherit;background:#fffcf6;width:min(510px,94vw);max-height:calc(100dvh - 110px);margin:auto;top:70px}dialog::backdrop{background:#27191770}dialog h3{margin:20px 0 8px}dialog p{margin:10px 0}dialog li{margin-bottom:7px}dialog ol{padding-left:21px}dialog label{display:block;margin:8px 0}input{accent-color:var(--green)}.track{max-width:620px;margin:16px auto}.track h2{margin:12px 0}.stage{padding:12px;border-left:4px solid #e6dbce}.done{border-color:#298262;color:#206049;background:#f0f6ea}.mobile{display:none}[hidden]{display:none!important}#status{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#302023;color:white;border-radius:14px;z-index:6;max-width:90%;width:max-content}#status:not(:empty){padding:12px 18px}
+@media(max-width:950px){.pool{padding:14px}.pools,.grid{gap:10px}.grid{grid-template-columns:1.55fr 1fr}.dish>svg{width:80px}.dish{gap:10px}.title{font-size:17px}.logo{width:40px;height:40px}.pool .row{gap:7px}.pool .spread{font-size:13px}.panel{padding:16px}.hero p{max-width:90%}}
+@media(max-width:760px){.notice{font-size:11px}.brand{font-size:20px}.brand svg{width:33px}nav{padding:12px 0;gap:3px}nav button{padding:7px 10px;font-size:12px}.hero{padding:22px 18px 18px}.drawing{width:46%;height:auto;bottom:auto;top:3%}.copy{width:auto}h1{font-size:clamp(30px,6.3vw,42px);width:50%}.hero h1 em{display:block}.hero p{font-size:14px;max-width:100%;margin-top:18px}.eyebrow{font-size:10px}.location{margin-top:13px}.location select{font-size:14px}.section{margin:20px 0 12px}.section .sub{font-size:12px}h2{font-size:22px}.pools{grid-template-columns:1fr}.pool{padding:12px 15px;border-radius:16px}.meter{margin:9px 0 6px}.pool .row{gap:12px}.pool .title{display:inline;margin-right:8px}.grid{display:block;margin:22px 0}.bag{position:static;margin-top:16px}.dish{display:grid;grid-template-columns:78px 1fr;padding:12px;gap:6px 12px}.dish>svg{grid-row:1/3;width:78px}.dish .info{grid-column:2}.dish .info>b{position:absolute;bottom:21px}.dish{position:relative}.dish .add,.dish .qty{grid-column:2;justify-self:end}.dish .sub{font-size:13px}.mobile{display:block;margin-top:14px;position:sticky;bottom:10px;box-shadow:0 4px 20px #59230e35}.actions{gap:7px}.actions button{font-size:13px}.menu{margin-top:12px}.track{margin-top:0}.pool small{font-size:12px}dialog{padding:18px}}
+@media(max-width:480px){.drawing{width:52%;top:22px;right:-4%}.hero h1 em{display:block}.hero p{margin-top:20px}.pool .title{display:block}.location span{display:none}.brand{gap:4px}.section{gap:4px}.section .sub{max-width:125px;text-align:right}.menuHead{align-items:start;flex-direction:column;gap:6px}}
+</style></head><body>
+<div class="notice"><b>SIMULATION</b> Illustrative restaurants, menu, fees, participants and times. No real order or payment.</div>
+<div class="wrap"><nav><div class="brand"><svg width="42" height="42" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="14" fill="#bf3921"/><path fill="#fff3d8" d="M6 20h32a16 16 0 0 1-32 0"/><path stroke="#fff3d8" stroke-width="3" stroke-linecap="round" d="m16 15-3-5m9 5 1-8m5 9 4-5"/><path stroke="#bf3921" stroke-width="2" fill="none" d="M17 25q5 8 10 0"/></svg><div>Campus<span>Pool</span></div></div><button id="help">How it works / MCP</button></nav>
+<main id="browse"><section class="hero">
+<svg class="drawing" aria-hidden="true" viewBox="0 0 500 246" preserveAspectRatio="xMidYMax meet">
+<circle cx="305" cy="139" r="134" fill="#ffb477"/>
+<g fill="#ef975b"><path d="M0 230h58v-70h84v-22h228v-20h80v41h50v87H0z"/><path d="M36 162h122l-61-32zm315-42h115l-58-31z"/><circle cx="409" cy="98" r="28"/><path d="M407 98V47l34 9-31 10v32"/></g>
+<path stroke="#ffda9e" stroke-width="10" stroke-dasharray="10 11" d="M65 184H160M380 142h60m-60 25h130"/>
+<path fill="#698460" d="M0 246q2-40 48-34-7-29 30-20-11-61 31-111 43 56 17 113 50-35 68 52m127 0q16-57 58-39 20-38 54-12-4-36 34-41 28 4 33 40v52"/>
+<ellipse cx="263" cy="230" rx="144" ry="8" fill="#332027" opacity=".23"/>
+<g stroke="#322026" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke-width="12" d="M235 158q-4 36-53 40m95-39q35 14 51 51"/>
+<g fill="#fff7df"><path d="M189 185l-4 25-24 11q-21 7-13-18l12-36q4-13 15-3l2 18z"/><path d="M313 204l21-10q9 12 24 12 21 1 17 21h-59z"/></g>
+<path d="M154 220l17-56m145 55h57m-24-15-5 6m-8-12-5 7M174 175l6 3"/>
+<g transform="rotate(-8 250 108)"><path d="M215 60q4-78 51 0m-30 0q4-78 50 0"/>
+<path d="M188 46h126l16 126H172z" fill="#fff6dc"/><path fill="#ee5738" d="M188 46l19 10 6 116h-41z"/><path fill="#ffce61" d="M207 56l107-10 16 126H213z"/>
+<path d="M224 91h88m-55 26q18 25 34-2"/><path fill="#322026" d="M230 87h34q-3 32-27 17zm45 0h33q-1 30-24 18z"/><path stroke="white" stroke-width="3" d="m245 91-6 7m50-7-6 7"/>
+<path d="M193 104q-43 2-43 36m172-31q41 40 55-4" stroke-width="8"/>
+<path fill="#fff7df" d="M139 135q-18 19 1 27 19 11 26-8 6-19-27-19zm226-28q-14-14-7-22 5-6 11 3l1-22q3-11 10-3l2 20 13-17q10-6 9 5l-13 23q3 21-26 13z"/></g>
+<path stroke-width="3" d="M121 119h33m-53 13h25m13-28h26m216-64 5-13m10 22 14-9"/>
+<path fill="#fff9d5" stroke-width="3" d="m145 25 5 16 16 6-16 5-5 17-6-17-16-5 16-6zm284 106 4 11 11 4-11 4-4 12-4-12-12-4 12-4z"/></g></svg>
+<div class="copy"><div class="eyebrow">Campus lunch club</div><h1>One drop. <em>Many plates.</em></h1><p>Pick a meal and meet at one campus stop. Could sharing the delivery fee cost less?</p>
+<label class="location"><svg width="19" height="21" viewBox="0 0 24 24" fill="none" stroke="#b53520" stroke-width="2"><path d="M12 22S3 13 3 10a9 9 0 1 1 18 0q0 5-9 12Z"/><circle cx="12" cy="10" r="3"/></svg><span>Shared pickup</span><select id="place" aria-label="Shared pickup point"><option>Main Gate</option><option>Library Steps</option><option>Hostel Courtyard</option></select></label></div></section>
+<div class="spread section"><h2>Choose a pool</h2><span class="sub">Demo time · 12:00 pm</span></div><div class="pools" id="pools"></div>
+<div class="grid"><section><div class="spread menuHead"><h2 id="menuTitle"></h2><span class="sub" id="drop"></span></div><div id="menu" class="menu"></div></section>
+<button class="primary mobile" id="jump" hidden></button><aside class="panel bag" id="bag" tabindex="-1"></aside></div>
+</main><main id="track" class="panel track" tabindex="-1" hidden></main>
+<div class="actions"><b class="sub">Demo controls</b><button id="fill">Fill remaining slots</button><button id="reset">↻ Reset demo</button></div>
+<footer class="center sub">Food for Thought Challenge · Offline prototype · No Swiggy or MCP connection</footer></div>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog><div id="status" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), money=n=>'₹'+(Number.isInteger(n)?n:n.toFixed(2));
+const data=[
+['Tiffin Tales','North Indian','#ffce77',5,60,[
+['Paneer tikka bowl',149,'Charred paneer, jeera rice & mint chutney','paneer'],
+['Rajma chawal',119,'Slow-cooked kidney beans & basmati rice','beans'],
+['Mango lassi',59,'Mango, chilled curd & cardamom','lassi']]],
+['Slice Society','Italian','#ffc7bb',4,72,[
+['Margherita pizza',179,'Basil, mozzarella & tomato on a 7″ crust','pizza'],
+['Garden pizza',199,'Peppers, olives, corn & mozzarella','garden'],
+['Lemon cooler',49,'Fresh lime, mint & soda','lime']]],
+['Wok Around','Indo-Chinese','#c1dec3',6,60,[
+['Hakka noodles',139,'Wok-tossed noodles, cabbage & peppers','noodles'],
+['Chilli paneer rice',159,'Crispy paneer, spring onions & fried rice','paneer'],
+['Peach iced tea',69,'Black tea, peach & ice','tea']]]];
+const counts=[[2,3,4],[3,1,5],[1,2,3]], names=['Main Gate','Library Steps','Hostel Courtyard'];
+let loc=0,pool=0,others,cart,stage,timer;
+const time=m=>(m>=60?'1':'12')+':'+String(m%60).padStart(2,'0')+' pm';
+const cutoff=i=>15+i*10+loc*5;
+function summary(){
+ const [name,, ,cap,fee,menu]=data[pool],n=others[loc][pool],people=n+1,full=n>=cap,
+ count=cart.reduce((a,b)=>a+b,0),subtotal=cart.reduce((a,b,i)=>a+b*menu[i][1],0),share=fee/people;
+ return {name,cap,fee,menu,n,people,full,count,subtotal,share,total:subtotal+share}
+}
+function art(k,logo=false){
+ let drink=['lassi','lime','tea'].includes(k),pizza=['pizza','garden'].includes(k),beans=k==='beans',nood=k==='noodles';
+ let s='<ellipse cx="61" cy="89" rx="41" ry="6" fill="#552416" opacity=".13"/>';
+ if(drink)s+='<path stroke="#295946" stroke-width="5" d="M60 57L74 12h15"/><path fill="'+({lassi:'#ffac25',lime:'#d4e77c',tea:'#cc6934'})[k]+'" stroke="#69392c" stroke-width="3" d="M36 29h48l-7 59H43z"/><ellipse cx="60" cy="29" rx="24" ry="6" fill="#fff6d8"/><path stroke="#fff3c6" stroke-width="5" d="M45 39l4 40"/><circle cx="81" cy="31" r="12" fill="#ffec87" stroke="#799039" stroke-width="4"/>';
+ else if(pizza){
+ s+='<circle cx="60" cy="51" r="43" fill="#e59538" stroke="#873f24" stroke-width="3"/><circle cx="60" cy="51" r="35" fill="#ffda75" stroke="#c03f20" stroke-width="5"/>';
+ for(let i=0;i<6;i++)s+='<g transform="rotate('+i*60+' 60 51)"><path d="M60 51V9" stroke="#934220" stroke-width="1.6"/><circle cx="72" cy="28" r="7" fill="'+(k==='pizza'?'#fff9dd':'#492f28')+'"/><ellipse cx="65" cy="39" rx="4" ry="8" fill="#3a8347" transform="rotate(35 65 39)"/></g>'
+ }else{
+ s+='<path d="M10 46Q18 92 60 92T110 46" fill="#e95332" stroke="#663027" stroke-width="3"/><ellipse cx="60" cy="44" rx="50" ry="25" fill="#fff5d6" stroke="#663027" stroke-width="3"/><ellipse cx="57" cy="45" rx="41" ry="20" fill="'+(beans?'#b74626':nood?'#ef9e32':'#f7ce80')+'"/>';
+ for(let i=0;i<16;i++){
+ let x=29+i%4*19+Math.sin(i)*5,y=30+Math.floor(i/4)*10+Math.cos(i)*4;
+ s+='<g transform="translate('+x+' '+y+') rotate('+Math.sin(i)*30+')">'+(beans?'<ellipse rx="8" ry="5" fill="#842e22" stroke="#ed8451"/>':nood?'<path d="M-9 4q8-15 13-3t12-3" stroke="#fff0a1" stroke-width="3" fill="none"/>':'<rect x="-8" y="-6" width="16" height="13" rx="3" fill="#ffae44" stroke="#ad421e" stroke-width="2"/><path d="M-6-4h11" stroke="#ffe29a" stroke-width="3"/>')+'</g>'
+ }
+ s+='<path d="M44 40q-23-1-18-15 17-3 18 15-3-20 16-19 0 15-16 19M73 54q10-14 20-6-4 10-20 6" fill="#39814a"/><path d="M34 76q25 13 52 0" fill="none" stroke="#ffce86" stroke-width="4"/>'
+ }
+ return '<svg aria-hidden="true" viewBox="0 0 120 104" style="'+(logo?'width:90%':'background:'+(drink?'#eef1d7':pizza?'#fee2d8':'#ffeac9'))+'">'+s+'</svg>'
+}
+function tell(t){clearTimeout(timer);$('status').textContent=t;timer=setTimeout(()=>$('status').textContent='',2600)}
+function bill(){
+ const {menu,fee,people,subtotal,share,total}=summary();
+ return '<div class="items">'+menu.map(([name,price],i)=>cart[i]?'<div class="spread"><span>'+cart[i]+' × '+name+' <small>('+money(price)+' each)</small></span><b>'+money(price*cart[i])+'</b></div>':'').join('')+'</div><div class="bill"><div class="spread">Item subtotal<b>'+money(subtotal)+'</b></div><div class="spread">Your delivery share<b>'+money(share)+'</b></div><small>'+money(fee)+' ÷ '+people+' people, including you</small><div class="spread total">Your estimate<b>'+money(total)+'</b></div></div><div class="note"><b>What if you ordered alone?</b><br>Assuming the same '+money(fee)+' fee, your total would be '+money(subtotal+fee)+'. The difference of '+money(fee-share)+' depends on this group size and fee.</div><p class="sub">Illustration only. Taxes, packaging and other charges excluded.</p>'
+}
+function render(){
+ const {name,menu,full,count,total,n,cap,share,fee,people}=summary();
+ $('browse').hidden=!!stage;$('track').hidden=!stage;
+ $('fill').disabled=full||!!stage&&people>=cap;
+ $('place').selectedIndex=loc;
+ if(stage){
+ $('track').innerHTML='<div class="eyebrow">✓ Simulated reservation</div><h2>'+['','You’re in the pool!','Pool closed','Ready for pickup'][stage]+'</h2><p>'+name+' · '+names[loc]+' · '+people+' of '+cap+' spots</p><p class="sub">No order sent or payment taken.</p><br>'+['Spot reserved','Cutoff · '+time(cutoff(pool)),'Meet at '+names[loc]+' · '+time(cutoff(pool)+30)].map((t,i)=>'<div class="stage '+(i<stage?'done':'')+'">'+(i<stage?'✓ ':'○ ')+t+'</div>').join('')+bill()+'<br>'+(stage<3?'<button id="advance" class="primary">Simulate '+(stage===1?'cutoff':'pickup')+' →</button>':'')+'<div class="center"><button class="plain" id="cancel">Cancel simulation & release spot</button></div>';
+ $('fill').disabled=stage>1||people>=cap;return
+ }
+ $('pools').innerHTML=data.map(([title,cuisine,color,max,f,m],i)=>{
+ let used=others[loc][i],active=i===pool;
+ return '<button class="pool" id="p'+i+'" aria-pressed="'+active+'"><span class="row"><span class="logo" style="background:'+color+'">'+art(m[0][3],true)+'</span><span><b class="title">'+title+'</b><small>'+cuisine+'</small></span><span class="round">'+(active?'✓':'')+'</span></span><span class="meter">'+Array.from({length:max},(_,j)=>'<i class="'+(j<used?'on':'')+'"></i>').join('')+'</span><span class="spread"><b class="green">'+(used===max?'Full · ':'')+used+'/'+max+' joined</b><span>Cutoff '+time(cutoff(i))+'</span></span></button>'
+ }).join('');
+ $('menuTitle').textContent=name+' menu';$('drop').textContent='Pickup · '+time(cutoff(pool)+30);
+ $('menu').innerHTML=menu.map(([title,price,desc,k],i)=>'<article class="dish">'+art(k)+'<div class="info"><span class="tag">Veg</span><h3>'+title+'</h3><p class="sub">'+desc+'</p><b>'+money(price)+'</b></div>'+(cart[i]?'<div class="qty"><button id="m'+i+'" aria-label="Remove one '+title+'">−</button><b>'+cart[i]+'</b><button id="a'+i+'" aria-label="Add one '+title+'" '+(full||cart[i]>=99?'disabled':'')+'>+</button></div>':'<button class="add" id="a'+i+'" aria-label="Add '+title+'" '+(full?'disabled':'')+'>Add ＋</button>')+'</article>').join('');
+ $('bag').innerHTML='<div class="spread"><h2>Your bag</h2><small>'+count+' item'+(count===1?'':'s')+'</small></div><p class="sub">'+names[loc]+' · '+name+'</p>'+(full?'<div class="note"><b>This pool is full.</b><br>Choose another pool or reset the demo.</div>':count?bill():'<div class="empty"><svg width="78" height="76" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="39" fill="#fff0d9"/><g stroke="#642e26" stroke-width="3" fill="none"><path d="M30 33q0-33 20 0"/><path fill="#ffc05e" d="M20 29h40l4 36H16z"/><path d="M32 48q8 14 16 0M30 39v5m20-5v5"/></g></svg><h3>What’s for lunch?</h3><p class="sub">Add a dish to start your estimate.</p></div><div class="note"><b>'+money(share)+' estimated delivery share</b><br>'+money(fee)+' ÷ '+people+' people if you join now.</div>')+'<br><button class="primary" id="review" '+(full||!count?'disabled':'')+'>'+(full?'Pool full':'Join pool & review →')+'</button><p class="center sub tiny">A spot is reserved only after confirmation.</p>';
+ $('jump').hidden=!count||full;$('jump').textContent='View bag · '+count+' item'+(count===1?'':'s')+' · '+money(total)+' →'
+}
+const modal=$('modal');
+function openPanel(title,html){
+ modal.innerHTML='<div class="spread"><h2 id="dialogTitle">'+title+'</h2><button id="close" aria-label="Close dialog">✕</button></div>'+html;
+ modal.showModal();modal.scrollTop=0
+}
+function clearBag(){cart=[0,0,0];stage=0}
+function reset(){others=counts.map(a=>a.slice());loc=pool=0;clearBag();render()}
+function topView(){window.scrollTo(0,0)}
+$('place').onchange=e=>{if(stage)return;loc=e.target.selectedIndex;render();tell('Pickup changed · '+names[loc])};
+document.addEventListener('click',e=>{
+ const button=e.target.closest('button');if(!button||button.disabled)return;
+ const id=button.id,i=Number(id[1]),s=summary();
+ if(id==='close'){modal.close();return}
+ if(id==='help'){openPanel('How it works / MCP','<h3>One shared stop</h3><ol><li>Select a pickup point and restaurant pool. Switching restaurants clears your bag.</li><li>Add dishes. Each participant counts once toward the shared fee, regardless of quantity.</li><li>Review and confirm a simulated spot. Advance the demo to see pickup or cancel to leave.</li></ol><p>The clock starts at noon and advances manually. Fill remaining slots adds simulated participants. Reset or reload to start over.</p><h3>Where MCP fits</h3><p>Swiggy Food was separately tested for live menu browsing in ChatGPT. This offline HTML is not connected to Swiggy or MCP.</p><p>A future integration could use supported Swiggy capabilities for restaurant and menu discovery. A separate coordination layer would manage pools, cutoffs and fee estimates. Any real checkout would require secure consent and explicit user review. Pooled checkout support is unverified.</p><h3>Pilot checklist</h3><p>Campus demand and potential savings are hypotheses. Restaurant names, availability and charges need validation.</p><label><input type="checkbox"> Ask students about demand, timing and willingness to share a pickup.</label><label><input type="checkbox"> Verify restaurant names, menus, availability and all fees at each stop.</label><label><input type="checkbox"> Compare matched solo and shared quotes including extra charges.</label><label><input type="checkbox"> Test campus access, handoff, cancellations and consent with volunteers.</label><p class="sub">Planning only · Checks clear when closed.</p>');return}
+ if(id==='reset'){reset();topView();tell('Demo reset');return}
+ if(id==='fill'){
+ others[loc][pool]=s.cap-(stage?1:0);render();tell('Pool full · '+s.cap+' of '+s.cap+' spots taken');return
+ }
+ if(stage){
+ if(id==='cancel'){clearBag();render();$('p'+pool).focus();tell('Reservation cancelled · Spot released')}
+ if(id==='advance'&&stage<3){stage++;render();$('track').focus();topView()}
+ return
+ }
+ if(/^p[012]$/.test(id)&&pool!==i){if(s.count)tell('Restaurant changed · Bag cleared');pool=i;clearBag();render();$(id).focus({preventScroll:true})}
+ if(/^[am][012]$/.test(id)){
+ if(id[0]==='a'&&s.full)return;
+ cart[i]=Math.min(99,Math.max(0,cart[i]+(id[0]==='a'?1:-1)));render();
+ let target=$(id);if(!target||target.disabled)target=$('m'+i)||$('a'+i);if(target.disabled)target=$('p'+pool);target.focus({preventScroll:true})
+ }
+ if(id==='jump'){$('bag').focus();$('bag').scrollIntoView({block:'center'})}
+ if(id==='review'&&s.count&&!s.full)openPanel('Review estimate','<h3>'+s.name+' · '+names[loc]+'</h3><p>Cutoff '+time(cutoff(pool))+' · Pickup '+time(cutoff(pool)+30)+'<br>'+s.people+' of '+s.cap+' spots with you</p>'+bill()+'<p><b>Simulation only.</b> No order or payment.</p><button class="primary" id="confirm">Confirm simulated reservation</button><div class="center"><button class="plain" id="edit">Edit bag</button></div>');
+ if(id==='edit')modal.close();
+ if(id==='confirm'&&modal.open&&s.count&&!s.full){modal.close();stage=1;render();$('track').focus();topView()}
+});
+reset();
+</script></body></html>
